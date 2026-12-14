@@ -1,14 +1,14 @@
 # 🍕 PizzaGo | Full-Stack Pizza Delivery Application
 
-PizzaGo is a full-stack pizza delivery platform developed as part of the Level 3 Web Development Internship at Oasis Infobyte.
+PizzaGo is a full-stack pizza delivery application developed as part of the Level 3 Web Development Internship at Oasis Infobyte.
 
-The application provides a complete online pizza ordering experience, allowing customers to explore pizzas, manage their carts, place orders, and track their order status. It also includes an administrative dashboard for managing pizzas, orders, customers, and inventory.
+The platform provides customers with an online pizza ordering experience, including browsing pizzas, managing shopping carts, placing orders, making payments, and tracking order status. It also provides an administrative dashboard for managing products, categories, orders, customers, and inventory.
 
 ## 🚀 Key Features
 
-### Customer Features
+### 👤 Customer Features
 
-- User registration and secure authentication.
+- User registration and secure login.
 - Browse pizzas and explore categories.
 - Search and discover available pizzas.
 - View detailed pizza information.
@@ -21,7 +21,7 @@ The application provides a complete online pizza ordering experience, allowing c
 - Track order status.
 - Responsive customer interface.
 
-### Admin Features
+### 🛠️ Admin Features
 
 - Dedicated admin dashboard.
 - Manage pizza products.
@@ -32,7 +32,7 @@ The application provides a complete online pizza ordering experience, allowing c
 - Monitor inventory and stock levels.
 - View sales and order statistics.
 
-### Additional Features
+### ✨ Additional Features
 
 - Protected routes and role-based access.
 - Server-side payment verification.
@@ -58,9 +58,25 @@ The application provides a complete online pizza ordering experience, allowing c
 
 ## 📸 Application Screenshots
 
-All application screenshots are available in the `screenshots/` directory.
+The project includes 13 screenshots demonstrating the customer experience and admin dashboard.
 
-The collection includes the homepage, menu, pizza details, shopping cart, checkout, payment, order tracking, customer orders, admin dashboard, product management, order management, inventory, and mobile layout.
+| Screenshot             | Description              |
+| ---------------------- | ------------------------ |
+| 01-home.png            | Homepage                 |
+| 02-menu.png            | Pizza menu               |
+| 03-pizza-details.png   | Pizza details            |
+| 04-cart.png            | Shopping cart            |
+| 05-checkout.png        | Checkout                 |
+| 06-razorpay.png        | Payment interface        |
+| 07-order-tracking.png  | Order tracking           |
+| 08-my-orders.png       | Customer orders          |
+| 09-admin-dashboard.png | Admin dashboard          |
+| 10-manage-pizzas.png   | Pizza management         |
+| 11-manage-orders.png   | Order management         |
+| 12-inventory.png       | Inventory management     |
+| 13-mobile.png          | Mobile responsive layout |
+
+View all screenshots in the [screenshots directory](./screenshots).
 
 ## 📂 Project Structure
 
@@ -99,10 +115,10 @@ WebDev-L3-PizzaDelivery/
 
 ## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sir-abdul-basit001/WebDev-L3-PizzaDelivery.git
+git clone https://github.com/sir-abdul-basit001//OIBSIP/WebDev-L3-PizzaDelivery.git
 cd WebDev-L3-PizzaDelivery
 ```
 
@@ -113,7 +129,7 @@ cd backend
 npm install
 ```
 
-Configure your backend environment variables in `.env` using the required configuration.
+Create a `.env` file inside the backend directory and configure the required environment variables.
 
 Start the backend:
 
@@ -130,7 +146,11 @@ cd frontend
 npm install
 ```
 
-Configure the frontend environment variables.
+Create the frontend environment file and configure:
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
 
 Start the frontend:
 
@@ -138,45 +158,63 @@ Start the frontend:
 npm run dev
 ```
 
+### 4. Open the Application
+
+```text
+http://localhost:5173
+```
+
+Check your actual backend port and API configuration before using these example values.
+
 ## 🔐 Environment Configuration
 
-Create your own environment files locally.
+The application requires environment variables for external services.
 
 Backend configuration may include:
 
-- MongoDB connection URI
-- JWT secret
-- Client URL
-- Cloudinary credentials
-- Razorpay test credentials
-- Email service credentials
+- MongoDB connection URI.
+- JWT secret.
+- Client URL.
+- Cloudinary credentials.
+- Razorpay test credentials.
+- Email service credentials.
 
 Frontend configuration:
 
-- VITE_API_URL
+- VITE_API_URL.
 
-Never commit environment files or private API credentials.
+Never upload `.env` files, passwords, private keys, or API credentials to GitHub.
 
 ## 💳 Payment Integration
 
 PizzaGo integrates Razorpay in test mode for payment testing.
 
-The payment workflow includes order creation, payment processing, and server-side payment verification.
+The payment workflow includes:
+
+- Order creation.
+- Payment processing.
+- Server-side payment verification.
+- Payment status management.
+
+Cash on Delivery is also available.
 
 Use test credentials and test payment methods only.
 
 ## 🌐 Project Links
 
-- Live Demo: [Add your deployment URL](#)
 - GitHub Repository: [PizzaGo Source Code](https://github.com/sir-abdul-basit001/WebDev-L3-PizzaDelivery)
-- Demo Video: [Add your video URL](#)
+- Screenshots: [View Application Screenshots](https://github.com/sir-abdul-basit001/WebDev-L3-PizzaDelivery/tree/main/screenshots)
+- Live Demo: To be added after deployment.
+- Demo Video: To be added after recording.
 
 ## 🎓 Internship Information
 
-**Program:** Web Development Internship  
-**Organization:** Oasis Infobyte  
-**Level:** Level 3  
-**Project:** Pizza Delivery Full-Stack Application
+| Detail       | Information                           |
+| ------------ | ------------------------------------- |
+| Organization | Oasis Infobyte                        |
+| Program      | Web Development Internship            |
+| Level        | Level 3                               |
+| Project      | Pizza Delivery Full-Stack Application |
 
 ## 👨‍💻 Developer
 
@@ -185,9 +223,9 @@ Use test credentials and test payment methods only.
 Full-Stack MERN Developer
 
 - GitHub: [sir-abdul-basit001](https://github.com/sir-abdul-basit001)
-- Portfolio: [Visit Portfolio](https://sir-abdul-basit-portfolio.vercel.app/)
-- LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/abdul-basit-961550426/)
+- Portfolio: [Visit My Portfolio](https://sir-abdul-basit-portfolio.vercel.app/)
+- LinkedIn: [Connect with Me](https://www.linkedin.com/in/abdul-basit-961550426/)
 
 ---
 
-Developed with dedication as part of the Oasis Infobyte Web Development Internship.
+Developed as part of the Oasis Infobyte Level 3 Web Development Internship.
