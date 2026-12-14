@@ -1,0 +1,32 @@
+@theme {
+  --color-brand: #b8f52a;
+  --color-brand-dark: #9ed91c;
+  --color-brand-soft: #efffce;
+
+  --color-mint: #17231a;
+  --color-mint-dark: #0d1510;
+
+  --color-ink: #f5f5f4;
+  --color-muted: #a3afa5;
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+
+  --font-sans: "Inter", "Poppins", sans-serif;
+}
+
+:root {
+  font-family: "Inter", "Poppins", sans-serif;
+  color: #f5f5f4;
+  background: #0d1510;
+  color-scheme: dark;
+}
+
+body,
+html,
+#root {
+  background: #0d1510;
+  color: #f5f5f4;
+}
